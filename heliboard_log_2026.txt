@@ -1,0 +1,1344 @@
+--------- beginning of main
+12-29 11:21:22.925 30925 30925 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+12-29 11:21:25.466 30925 30925 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+12-29 11:21:25.466 30925 30925 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+12-29 11:21:25.510 30925 30925 W View    : requestLayout() improperly called by android.widget.LinearLayout{de837c V.E...... ......ID 0,0-766,103 #7f0a00ad app:id/toolbar} during layout: running second layout pass
+12-29 11:21:25.510 30925 30925 W View    : requestLayout() improperly called by android.widget.LinearLayout{8b5f405 V.E...... ......ID 0,1644-1208,2521 #7f0a0084 app:id/main_keyboard_frame} during layout: running second layout pass
+12-29 11:21:27.733 30925 30925 W Choreographer: Already have a pending vsync event.  There should only be one at a time.
+12-29 11:21:27.785 30925 30925 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+12-29 11:21:27.786 30925 30925 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+12-29 11:21:27.816 30925 30925 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@13aa7e4
+12-29 11:21:30.743 30925 30925 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@63841f0
+12-29 11:21:34.242 30925 30925 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@63841f0
+12-29 11:21:35.816 30925 30925 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@63841f0
+12-29 11:21:41.536 30925 30925 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@63841f0
+12-29 11:21:42.371 30925 30925 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@63841f0
+12-29 11:21:43.352 30925 30925 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@63841f0
+12-29 11:21:45.120 30925 30925 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+12-29 11:21:45.121 30925 30925 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+12-29 11:21:46.564 30925 30925 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+12-29 11:21:46.564 30925 30925 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+12-29 11:21:46.605 30925 30925 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@13aa7e4
+
+
+2026-12-28 11:02:15.965491 I FoldableUtils: not foldable
+2026-12-28 11:02:15.981522 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 11:02:15.987180 I startup: Starting helium314.keyboard version 4.2 (4201) on Android 16 (SDK 36)
+2026-12-28 11:02:16.004861 W JniUtils: Could not load system glide typing library jni_latinimegoogle: dlopen failed: library "libjni_latinimegoogle.so" not found
+2026-12-28 11:02:16.014085 I LatinIME: Hardware accelerated drawing: true
+2026-12-28 11:02:16.044260 W InputAttributes: No editor info for this field. Bug?
+2026-12-28 11:02:16.044483 I Settings: loadSettings
+2026-12-28 11:02:16.045965 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 11:02:16.058926 I DictionaryFacilitatorImpl: resetDictionaries, force reloading main dictionary: false
+2026-12-28 11:02:16.059100 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 11:02:16.084524 I LatinIME: ringer mode changed, zen_mode on: false
+2026-12-28 11:15:11.884031 D LatinIME: onInitializeInterface
+2026-12-28 11:15:11.885420 I Settings: loadSettings
+2026-12-28 11:15:11.886813 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 11:15:17.181602 I LatinIME: onFinishInput
+2026-12-28 11:15:20.914830 I LatinIME: onFinishInput
+2026-12-28 11:15:22.777129 I LatinIME: onFinishInput
+2026-12-28 11:15:23.940893 I LatinIME: onFinishInput
+2026-12-28 11:15:23.941202 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 11:15:23.941289 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 11:15:23.961658 D KeyboardSwitcher: create new input view
+2026-12-28 11:15:24.049041 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 11:15:24.049336 I Settings: loadSettings
+2026-12-28 11:15:24.049865 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 11:15:24.051354 I LatinIME: Starting input. Cursor position = 0,801
+2026-12-28 11:15:24.063862 E RichInputConnection: Unable to connect to the editor to retrieve text.
+2026-12-28 11:15:24.064028 D RichInputConnection: Will try to retrieve text later.
+2026-12-28 11:15:24.205276 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 11:15:24.205581 I LatinIME: Restarting input. Cursor position = 0,801
+2026-12-28 11:15:31.233959 I LatinIME: hideWindow
+2026-12-28 11:15:31.234406 I LatinIME: onFinishInputView
+2026-12-28 11:15:31.234672 I LatinIME: onWindowHidden
+2026-12-28 11:15:32.609974 I LatinIME: onFinishInput
+2026-12-28 11:15:39.551958 I LatinIME: onFinishInput
+2026-12-28 11:15:40.883105 I LatinIME: onFinishInput
+2026-12-28 11:15:41.443573 I LatinIME: onFinishInput
+2026-12-28 11:26:15.149408 I LatinIME: onConfigurationChanged
+2026-12-28 11:26:15.154286 I Settings: loadSettings
+2026-12-28 11:26:15.157400 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 11:26:15.178915 D KeyboardSwitcher: create new input view
+2026-12-28 11:26:15.330021 D LatinIME: onInitializeInterface
+2026-12-28 11:26:15.922750 I LatinIME: onConfigurationChanged
+2026-12-28 11:26:15.923519 I Settings: loadSettings
+2026-12-28 11:26:15.925138 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 11:26:15.926890 D KeyboardSwitcher: create new input view
+2026-12-28 11:26:16.085187 D LatinIME: onInitializeInterface
+2026-12-28 11:27:03.052520 I LatinIME: onFinishInput
+2026-12-28 11:28:04.604563 I LatinIME: onFinishInput
+2026-12-28 11:33:05.010064 I LatinIME: onFinishInput
+2026-12-28 12:02:07.713761 I LatinIME: onFinishInput
+2026-12-28 12:02:08.703146 I LatinIME: onFinishInput
+2026-12-28 12:03:56.206322 I LatinIME: onConfigurationChanged
+2026-12-28 12:03:56.212691 I Settings: loadSettings
+2026-12-28 12:03:56.214545 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:03:56.219376 D KeyboardSwitcher: create new input view
+2026-12-28 12:03:56.301992 D LatinIME: onInitializeInterface
+2026-12-28 12:03:56.304585 I LatinIME: onFinishInput
+2026-12-28 12:04:00.342170 I LatinIME: onConfigurationChanged
+2026-12-28 12:04:00.351870 I Settings: loadSettings
+2026-12-28 12:04:00.354613 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:00.357153 D KeyboardSwitcher: create new input view
+2026-12-28 12:04:00.682235 D LatinIME: onInitializeInterface
+2026-12-28 12:04:00.858373 I LatinIME: onFinishInput
+2026-12-28 12:04:01.050843 I LatinIME: onFinishInput
+2026-12-28 12:04:01.479639 I LatinIME: onFinishInput
+2026-12-28 12:04:02.639087 I LatinIME: onFinishInput
+2026-12-28 12:04:02.645931 D KeyboardSwitcher: create new input view
+2026-12-28 12:04:02.677287 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:02.677510 I Settings: loadSettings
+2026-12-28 12:04:02.678042 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:02.681090 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:04:02.713750 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 12:04:02.810860 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 12:04:04.927009 I LatinIME: onFinishInputView
+2026-12-28 12:04:04.927497 I LatinIME: onFinishInput
+2026-12-28 12:04:04.928463 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:04.928681 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 12:04:04.928728 I Settings: loadSettings
+2026-12-28 12:04:04.929310 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:04.930662 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 12:04:05.078328 I LatinIME: hideWindow
+2026-12-28 12:04:05.079427 I LatinIME: onFinishInputView
+2026-12-28 12:04:05.079657 I LatinIME: onWindowHidden
+2026-12-28 12:04:05.825397 I LatinIME: onFinishInput
+2026-12-28 12:04:05.825848 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 12:04:05.825873 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 12:04:05.869139 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:05.869414 I Settings: loadSettings
+2026-12-28 12:04:05.870055 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:05.871546 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:04:07.266728 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:07.267014 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 12:04:07.267069 I Settings: loadSettings
+2026-12-28 12:04:07.268395 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:07.269797 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 12:04:07.299773 I LatinIME: hideWindow
+2026-12-28 12:04:07.300836 I LatinIME: onFinishInputView
+2026-12-28 12:04:07.301059 I LatinIME: onWindowHidden
+2026-12-28 12:04:10.582026 I LatinIME: onFinishInput
+2026-12-28 12:04:11.594650 I LatinIME: onFinishInput
+2026-12-28 12:04:12.600519 I LatinIME: onFinishInput
+2026-12-28 12:04:12.611880 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:12.612150 I Settings: loadSettings
+2026-12-28 12:04:12.612774 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:12.614082 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:04:12.615894 E RichInputConnection: Unable to connect to the editor to retrieve text.
+2026-12-28 12:04:12.615950 D RichInputConnection: Will try to retrieve text later.
+2026-12-28 12:04:12.621421 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:12.621729 I LatinIME: Restarting input. Cursor position = 0,0
+2026-12-28 12:04:25.350449 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:25.350652 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 12:04:25.350686 I Settings: loadSettings
+2026-12-28 12:04:25.351245 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:04:25.352631 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 12:04:25.388814 I LatinIME: hideWindow
+2026-12-28 12:04:25.389273 I LatinIME: onFinishInputView
+2026-12-28 12:04:25.389464 I LatinIME: onWindowHidden
+2026-12-28 12:07:20.419520 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:07:20.419757 I Settings: loadSettings
+2026-12-28 12:07:20.420234 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:07:20.421382 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:07:31.869251 W RichInputConnection: cached text out of sync, reloading
+2026-12-28 12:07:52.832543 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:07:52.832801 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 12:07:52.832849 I Settings: loadSettings
+2026-12-28 12:07:52.834132 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:07:52.835355 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 12:07:52.876439 I LatinIME: hideWindow
+2026-12-28 12:07:52.876965 I LatinIME: onFinishInputView
+2026-12-28 12:07:52.877164 I LatinIME: onWindowHidden
+2026-12-28 12:09:27.451094 I LatinIME: onFinishInput
+2026-12-28 12:09:27.465153 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:27.465424 I Settings: loadSettings
+2026-12-28 12:09:27.465985 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:27.467303 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:09:27.522877 I LatinIME: hideWindow
+2026-12-28 12:09:27.523641 I LatinIME: onFinishInputView
+2026-12-28 12:09:27.523901 I LatinIME: onWindowHidden
+2026-12-28 12:09:28.042050 I LatinIME: onFinishInput
+2026-12-28 12:09:28.051258 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:28.051518 I Settings: loadSettings
+2026-12-28 12:09:28.052064 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:28.053495 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:09:31.787034 I LatinIME: onFinishInputView
+2026-12-28 12:09:31.788429 I LatinIME: onFinishInput
+2026-12-28 12:09:31.789396 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:31.789596 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 12:09:31.789646 I Settings: loadSettings
+2026-12-28 12:09:31.790212 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:31.792898 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 12:09:31.871450 I LatinIME: hideWindow
+2026-12-28 12:09:31.872010 I LatinIME: onFinishInputView
+2026-12-28 12:09:31.872271 I LatinIME: onWindowHidden
+2026-12-28 12:09:33.334987 I LatinIME: onFinishInput
+2026-12-28 12:09:33.335415 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 12:09:33.335441 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 12:09:33.345513 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:33.345738 I Settings: loadSettings
+2026-12-28 12:09:33.346198 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:33.347264 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:09:33.348879 E RichInputConnection: Unable to connect to the editor to retrieve text.
+2026-12-28 12:09:33.348938 D RichInputConnection: Will try to retrieve text later.
+2026-12-28 12:09:33.357661 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:33.357928 I LatinIME: Restarting input. Cursor position = 0,0
+2026-12-28 12:09:37.803405 I LatinIME: hideWindow
+2026-12-28 12:09:37.804458 I LatinIME: onFinishInputView
+2026-12-28 12:09:37.804713 I LatinIME: onWindowHidden
+2026-12-28 12:09:45.717629 I LatinIME: onFinishInput
+2026-12-28 12:09:47.298038 I LatinIME: onFinishInput
+2026-12-28 12:09:47.318666 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:47.318923 I Settings: loadSettings
+2026-12-28 12:09:47.320224 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:47.321573 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:09:47.368270 I LatinIME: hideWindow
+2026-12-28 12:09:47.369165 I LatinIME: onFinishInputView
+2026-12-28 12:09:47.369395 I LatinIME: onWindowHidden
+2026-12-28 12:09:47.760071 I LatinIME: onFinishInput
+2026-12-28 12:09:47.770378 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:47.770932 I Settings: loadSettings
+2026-12-28 12:09:47.771858 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:47.773339 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:09:49.280976 I LatinIME: onFinishInputView
+2026-12-28 12:09:49.281404 I LatinIME: onFinishInput
+2026-12-28 12:09:49.282433 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:49.282630 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 12:09:49.282666 I Settings: loadSettings
+2026-12-28 12:09:49.283145 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:49.285250 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 12:09:49.323128 I LatinIME: hideWindow
+2026-12-28 12:09:49.324069 I LatinIME: onFinishInputView
+2026-12-28 12:09:49.324328 I LatinIME: onWindowHidden
+2026-12-28 12:09:52.921878 I LatinIME: onFinishInput
+2026-12-28 12:09:53.774328 I LatinIME: onFinishInput
+2026-12-28 12:09:55.488106 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:55.488390 I Settings: loadSettings
+2026-12-28 12:09:55.488910 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:09:55.490137 I LatinIME: Starting input. Cursor position = 6,6
+2026-12-28 12:10:02.288270 I LatinIME: hideWindow
+2026-12-28 12:10:02.288663 I LatinIME: onFinishInputView
+2026-12-28 12:10:02.288888 I LatinIME: onWindowHidden
+2026-12-28 12:10:05.389038 I LatinIME: onFinishInput
+2026-12-28 12:10:18.211656 I LatinIME: onFinishInput
+2026-12-28 12:10:21.452997 I LatinIME: onFinishInput
+2026-12-28 12:10:24.733901 I LatinIME: onFinishInput
+2026-12-28 12:10:27.584305 I LatinIME: onFinishInput
+2026-12-28 12:10:35.637172 I LatinIME: onFinishInput
+2026-12-28 12:11:06.119509 I LatinIME: onFinishInput
+2026-12-28 12:11:11.373662 I LatinIME: onFinishInput
+2026-12-28 12:11:11.374011 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 12:11:11.374044 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 12:11:11.380882 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:11:11.381115 I Settings: loadSettings
+2026-12-28 12:11:11.381662 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:11:11.383091 I LatinIME: Starting input. Cursor position = 13,13
+2026-12-28 12:11:11.385163 E RichInputConnection: Unable to connect to the editor to retrieve text.
+2026-12-28 12:11:11.385236 D RichInputConnection: Will try to retrieve text later.
+2026-12-28 12:11:11.390827 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:11:11.391101 I LatinIME: Restarting input. Cursor position = 13,13
+2026-12-28 12:11:19.111628 I LatinIME: hideWindow
+2026-12-28 12:11:19.111988 I LatinIME: onFinishInputView
+2026-12-28 12:11:19.112294 I LatinIME: onWindowHidden
+2026-12-28 12:11:41.424770 I LatinIME: onFinishInput
+2026-12-28 12:11:56.356259 I LatinIME: onFinishInput
+2026-12-28 12:11:57.308394 I LatinIME: onFinishInput
+2026-12-28 12:11:59.820831 I LatinIME: onFinishInput
+2026-12-28 12:12:23.706197 I LatinIME: onFinishInput
+2026-12-28 12:12:27.606236 I LatinIME: onFinishInput
+2026-12-28 12:12:33.457985 I LatinIME: onFinishInput
+2026-12-28 12:12:37.643553 I LatinIME: onFinishInput
+2026-12-28 12:13:30.371456 I LatinIME: onFinishInput
+2026-12-28 12:13:32.796934 I LatinIME: onFinishInput
+2026-12-28 12:13:32.832614 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:13:32.832885 I Settings: loadSettings
+2026-12-28 12:13:32.834099 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:13:32.835314 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:13:32.884955 I LatinIME: hideWindow
+2026-12-28 12:13:32.885830 I LatinIME: onFinishInputView
+2026-12-28 12:13:32.886093 I LatinIME: onWindowHidden
+2026-12-28 12:13:33.558195 I LatinIME: onFinishInput
+2026-12-28 12:13:33.579491 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:13:33.580001 I Settings: loadSettings
+2026-12-28 12:13:33.580790 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:13:33.582160 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:13:34.521741 I LatinIME: hideWindow
+2026-12-28 12:13:34.522665 I LatinIME: onFinishInputView
+2026-12-28 12:13:34.522877 I LatinIME: onWindowHidden
+2026-12-28 12:13:34.943707 I LatinIME: onFinishInput
+2026-12-28 12:13:44.919498 I LatinIME: onFinishInput
+2026-12-28 12:14:06.264482 I LatinIME: onFinishInput
+2026-12-28 12:14:07.722516 I LatinIME: onFinishInput
+2026-12-28 12:14:14.726191 I LatinIME: onFinishInput
+2026-12-28 12:14:19.421077 I LatinIME: onFinishInput
+2026-12-28 12:14:19.457664 I LatinIME: onFinishInput
+2026-12-28 12:14:20.375593 I LatinIME: onFinishInput
+2026-12-28 12:15:33.043030 I LatinIME: onFinishInput
+2026-12-28 12:15:38.295310 I LatinIME: onFinishInput
+2026-12-28 12:15:43.729552 I LatinIME: onFinishInput
+2026-12-28 12:17:52.078162 I LatinIME: onConfigurationChanged
+2026-12-28 12:17:52.081571 I Settings: loadSettings
+2026-12-28 12:17:52.083145 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:17:52.086202 D KeyboardSwitcher: create new input view
+2026-12-28 12:17:52.164692 D LatinIME: onInitializeInterface
+2026-12-28 12:17:52.371798 I LatinIME: onConfigurationChanged
+2026-12-28 12:17:52.381554 I Settings: loadSettings
+2026-12-28 12:17:52.383312 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:17:52.385918 D KeyboardSwitcher: create new input view
+2026-12-28 12:17:52.444153 D LatinIME: onInitializeInterface
+2026-12-28 12:17:52.445856 I LatinIME: onFinishInput
+2026-12-28 12:17:52.611753 I LatinIME: onFinishInput
+2026-12-28 12:18:40.333315 I LatinIME: onFinishInput
+2026-12-28 12:18:44.924663 I LatinIME: onFinishInput
+2026-12-28 12:18:44.976628 I LatinIME: onFinishInput
+2026-12-28 12:18:46.903672 I LatinIME: onFinishInput
+2026-12-28 12:19:01.795428 I LatinIME: onFinishInput
+2026-12-28 12:19:03.563962 I LatinIME: onFinishInput
+2026-12-28 12:19:09.264017 I LatinIME: onFinishInput
+2026-12-28 12:19:10.334323 I LatinIME: onFinishInput
+2026-12-28 12:19:27.083229 I LatinIME: onFinishInput
+2026-12-28 12:19:27.955131 I LatinIME: onFinishInput
+2026-12-28 12:20:02.632261 I LatinIME: onFinishInput
+2026-12-28 12:20:05.937829 I LatinIME: onFinishInput
+2026-12-28 12:20:13.667972 I LatinIME: onFinishInput
+2026-12-28 12:20:14.544130 I LatinIME: onFinishInput
+2026-12-28 12:21:43.660372 I LatinIME: onFinishInput
+2026-12-28 12:21:48.456842 I LatinIME: onFinishInput
+2026-12-28 12:21:51.030541 I LatinIME: onFinishInput
+2026-12-28 12:21:51.830731 I LatinIME: onFinishInput
+2026-12-28 12:22:16.639285 I LatinIME: onFinishInput
+2026-12-28 12:22:19.026878 I LatinIME: onFinishInput
+2026-12-28 12:22:19.446605 I LatinIME: onFinishInput
+2026-12-28 12:22:22.263069 I LatinIME: onFinishInput
+2026-12-28 12:23:22.964762 I LatinIME: onFinishInput
+2026-12-28 12:23:27.085306 I LatinIME: onFinishInput
+2026-12-28 12:23:28.846991 I LatinIME: onFinishInput
+2026-12-28 12:23:29.861063 I LatinIME: onFinishInput
+2026-12-28 12:23:31.584820 I LatinIME: onFinishInput
+2026-12-28 12:23:32.626027 I LatinIME: onFinishInput
+2026-12-28 12:25:41.339906 I LatinIME: onFinishInput
+2026-12-28 12:25:42.190071 I LatinIME: onFinishInput
+2026-12-28 12:25:44.964869 I LatinIME: onFinishInput
+2026-12-28 12:25:45.992810 I LatinIME: onFinishInput
+2026-12-28 12:25:45.997052 D KeyboardSwitcher: create new input view
+2026-12-28 12:25:46.022061 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:25:46.022773 I Settings: loadSettings
+2026-12-28 12:25:46.025164 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:25:46.027646 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:25:46.834052 I LatinIME: onFinishInputView
+2026-12-28 12:25:46.834358 I LatinIME: onFinishInput
+2026-12-28 12:25:46.835041 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:25:46.835232 I Settings: loadSettings
+2026-12-28 12:25:46.835682 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:25:46.836900 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 12:25:46.865728 I LatinIME: hideWindow
+2026-12-28 12:25:46.866611 I LatinIME: onFinishInputView
+2026-12-28 12:25:46.866843 I LatinIME: onWindowHidden
+2026-12-28 12:25:48.160598 I LatinIME: onFinishInput
+2026-12-28 12:26:42.491528 I LatinIME: onFinishInput
+2026-12-28 12:26:44.298426 I LatinIME: onFinishInput
+2026-12-28 12:26:54.042250 I LatinIME: onFinishInput
+2026-12-28 12:31:22.847280 I LatinIME: onConfigurationChanged
+2026-12-28 12:31:22.848065 I Settings: loadSettings
+2026-12-28 12:31:22.852065 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:31:22.853723 D KeyboardSwitcher: create new input view
+2026-12-28 12:31:23.034727 D LatinIME: onInitializeInterface
+2026-12-28 12:31:25.826393 I LatinIME: onConfigurationChanged
+2026-12-28 12:31:25.840147 I Settings: loadSettings
+2026-12-28 12:31:25.842788 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:31:25.846335 D KeyboardSwitcher: create new input view
+2026-12-28 12:31:26.044275 D LatinIME: onInitializeInterface
+2026-12-28 12:31:30.537490 I LatinIME: onConfigurationChanged
+2026-12-28 12:31:30.567100 I Settings: loadSettings
+2026-12-28 12:31:30.572096 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:31:30.654560 D KeyboardSwitcher: create new input view
+2026-12-28 12:31:30.741913 D LatinIME: onInitializeInterface
+2026-12-28 12:31:35.732399 I LatinIME: onFinishInput
+2026-12-28 12:36:48.379724 I LatinIME: onFinishInput
+2026-12-28 12:36:53.795480 I LatinIME: onConfigurationChanged
+2026-12-28 12:36:53.798394 I Settings: loadSettings
+2026-12-28 12:36:53.798889 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:36:53.799971 D KeyboardSwitcher: create new input view
+2026-12-28 12:36:53.922726 D LatinIME: onInitializeInterface
+2026-12-28 12:37:54.466617 I LatinIME: onFinishInput
+2026-12-28 12:38:26.046926 I LatinIME: onConfigurationChanged
+2026-12-28 12:38:26.065212 I Settings: loadSettings
+2026-12-28 12:38:26.074256 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:38:26.085945 D KeyboardSwitcher: create new input view
+2026-12-28 12:38:26.220875 D LatinIME: onInitializeInterface
+2026-12-28 12:46:43.993542 I LatinIME: onFinishInput
+2026-12-28 12:46:45.979260 I LatinIME: onConfigurationChanged
+2026-12-28 12:46:45.982393 I Settings: loadSettings
+2026-12-28 12:46:45.992462 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:46:45.994676 D KeyboardSwitcher: create new input view
+2026-12-28 12:46:46.153075 D LatinIME: onInitializeInterface
+2026-12-28 12:46:51.747265 I LatinIME: onFinishInput
+2026-12-28 12:46:51.810991 I LatinIME: onConfigurationChanged
+2026-12-28 12:46:51.813143 I Settings: loadSettings
+2026-12-28 12:46:51.813673 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 12:46:51.815654 D KeyboardSwitcher: create new input view
+2026-12-28 12:46:51.912162 D LatinIME: onInitializeInterface
+2026-12-28 13:03:49.294873 I LatinIME: onFinishInput
+2026-12-28 13:12:01.689947 I LatinIME: onFinishInput
+2026-12-28 13:12:08.559921 I LatinIME: onConfigurationChanged
+2026-12-28 13:12:08.561957 I Settings: loadSettings
+2026-12-28 13:12:08.565993 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:12:08.567018 D KeyboardSwitcher: create new input view
+2026-12-28 13:12:08.700281 D LatinIME: onInitializeInterface
+2026-12-28 13:13:13.933575 I LatinIME: onFinishInput
+2026-12-28 13:13:13.994621 I LatinIME: onConfigurationChanged
+2026-12-28 13:13:13.999177 I Settings: loadSettings
+2026-12-28 13:13:14.006441 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:13:14.009729 D KeyboardSwitcher: create new input view
+2026-12-28 13:13:14.140594 D LatinIME: onInitializeInterface
+2026-12-28 13:51:38.530042 I LatinIME: onFinishInput
+2026-12-28 13:51:38.628024 I LatinIME: onConfigurationChanged
+2026-12-28 13:51:38.636865 I Settings: loadSettings
+2026-12-28 13:51:38.637363 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:38.641713 D KeyboardSwitcher: create new input view
+2026-12-28 13:51:38.734577 D LatinIME: onInitializeInterface
+2026-12-28 13:51:41.567972 I LatinIME: onFinishInput
+2026-12-28 13:51:43.697718 I LatinIME: onFinishInput
+2026-12-28 13:51:43.697994 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 13:51:43.698022 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 13:51:43.726379 D KeyboardSwitcher: create new input view
+2026-12-28 13:51:43.776271 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:43.776505 I Settings: loadSettings
+2026-12-28 13:51:43.777109 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:43.778527 I LatinIME: Starting input. Cursor position = 0,10
+2026-12-28 13:51:47.980233 I LatinIME: onFinishInputView
+2026-12-28 13:51:47.980796 I LatinIME: onFinishInput
+2026-12-28 13:51:47.981920 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:47.982165 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 13:51:47.982213 I Settings: loadSettings
+2026-12-28 13:51:47.983545 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:47.985108 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 13:51:48.010289 I LatinIME: hideWindow
+2026-12-28 13:51:48.011081 I LatinIME: onFinishInputView
+2026-12-28 13:51:48.011338 I LatinIME: onWindowHidden
+2026-12-28 13:51:48.727705 I LatinIME: onFinishInput
+2026-12-28 13:51:48.784199 I LatinIME: onFinishInput
+2026-12-28 13:51:48.789184 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:48.789431 I Settings: loadSettings
+2026-12-28 13:51:48.789965 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:48.792671 I LatinIME: Starting input. Cursor position = 11,11
+2026-12-28 13:51:49.390540 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:49.390757 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 13:51:49.390807 I Settings: loadSettings
+2026-12-28 13:51:49.391290 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:49.392624 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 13:51:49.421899 I LatinIME: hideWindow
+2026-12-28 13:51:49.422426 I LatinIME: onFinishInputView
+2026-12-28 13:51:49.422660 I LatinIME: onWindowHidden
+2026-12-28 13:51:50.711997 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 13:51:50.712076 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 13:51:50.718983 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:50.719273 I Settings: loadSettings
+2026-12-28 13:51:50.719789 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:51:50.721232 I LatinIME: Starting input. Cursor position = 0,10
+2026-12-28 13:52:04.043951 I LatinIME: hideWindow
+2026-12-28 13:52:04.044280 I LatinIME: onFinishInputView
+2026-12-28 13:52:04.044574 I LatinIME: onWindowHidden
+2026-12-28 13:52:06.255350 I LatinIME: onFinishInput
+2026-12-28 13:52:19.601931 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:52:19.602195 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 13:52:19.602263 I Settings: loadSettings
+2026-12-28 13:52:19.603556 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:52:19.604951 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 13:52:19.648670 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:52:19.648959 I Settings: loadSettings
+2026-12-28 13:52:19.649633 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:52:19.651515 I LatinIME: Restarting input. Cursor position = 0,0
+2026-12-28 13:52:31.172992 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:52:31.173260 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 13:52:31.173317 I Settings: loadSettings
+2026-12-28 13:52:31.173878 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:52:31.176348 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 13:52:31.327524 I LatinIME: hideWindow
+2026-12-28 13:52:31.328378 I LatinIME: onFinishInputView
+2026-12-28 13:52:31.328605 I LatinIME: onWindowHidden
+2026-12-28 13:56:43.132344 I LatinIME: onFinishInput
+2026-12-28 13:56:54.551262 I LatinIME: onFinishInput
+2026-12-28 13:57:01.366756 I LatinIME: onFinishInput
+2026-12-28 13:57:02.405072 I LatinIME: onFinishInput
+2026-12-28 13:57:02.409814 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:57:02.410057 I Settings: loadSettings
+2026-12-28 13:57:02.410631 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:57:02.412172 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 13:57:05.348260 I LatinIME: onFinishInputView
+2026-12-28 13:57:05.349010 I LatinIME: onFinishInput
+2026-12-28 13:57:05.349744 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:57:05.349924 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 13:57:05.349961 I Settings: loadSettings
+2026-12-28 13:57:05.351206 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:57:05.352593 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 13:57:05.364836 I LatinIME: hideWindow
+2026-12-28 13:57:05.365940 I LatinIME: onFinishInputView
+2026-12-28 13:57:05.366246 I LatinIME: onWindowHidden
+2026-12-28 13:58:25.406556 I LatinIME: onFinishInput
+2026-12-28 13:58:25.413498 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:58:25.413900 I Settings: loadSettings
+2026-12-28 13:58:25.414603 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:58:25.416208 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 13:58:25.469012 I LatinIME: hideWindow
+2026-12-28 13:58:25.469761 I LatinIME: onFinishInputView
+2026-12-28 13:58:25.469991 I LatinIME: onWindowHidden
+2026-12-28 13:58:26.687276 I LatinIME: onFinishInput
+2026-12-28 13:58:27.631372 I LatinIME: onFinishInput
+2026-12-28 13:58:27.631564 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 13:58:27.631583 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 13:58:27.652157 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:58:27.652381 I Settings: loadSettings
+2026-12-28 13:58:27.652959 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 13:58:27.654232 I LatinIME: Starting input. Cursor position = 0,795
+2026-12-28 13:58:38.215476 I LatinIME: hideWindow
+2026-12-28 13:58:38.215824 I LatinIME: onFinishInputView
+2026-12-28 13:58:38.216213 I LatinIME: onWindowHidden
+2026-12-28 13:58:56.842331 I LatinIME: onFinishInput
+2026-12-28 13:58:59.144979 I LatinIME: onFinishInput
+2026-12-28 13:59:01.281022 I LatinIME: onFinishInput
+2026-12-28 14:00:04.678106 I LatinIME: onFinishInput
+2026-12-28 14:00:04.732362 I LatinIME: onConfigurationChanged
+2026-12-28 14:00:04.741490 I Settings: loadSettings
+2026-12-28 14:00:04.742661 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 14:00:04.745259 D KeyboardSwitcher: create new input view
+2026-12-28 14:00:04.936327 D LatinIME: onInitializeInterface
+2026-12-28 14:27:01.659753 I LatinIME: onFinishInput
+2026-12-28 14:27:03.286825 I LatinIME: onConfigurationChanged
+2026-12-28 14:27:03.288382 I Settings: loadSettings
+2026-12-28 14:27:03.290010 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 14:27:03.292168 D KeyboardSwitcher: create new input view
+2026-12-28 14:27:03.514257 D LatinIME: onInitializeInterface
+2026-12-28 14:27:11.901470 I LatinIME: onFinishInput
+2026-12-28 14:27:12.325260 I LatinIME: onFinishInput
+2026-12-28 14:27:12.958013 I LatinIME: onFinishInput
+2026-12-28 14:27:12.962254 D KeyboardSwitcher: create new input view
+2026-12-28 14:27:12.987073 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 14:27:12.987297 I Settings: loadSettings
+2026-12-28 14:27:12.988386 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 14:27:12.989574 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 14:27:14.837482 I LatinIME: onConfigurationChanged
+2026-12-28 14:27:14.838722 I Settings: loadSettings
+2026-12-28 14:27:14.839745 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 14:27:14.840982 D KeyboardSwitcher: create new input view
+2026-12-28 14:27:14.887023 D LatinIME: onInitializeInterface
+2026-12-28 14:27:14.889476 D KeyboardSwitcher: create new input view
+2026-12-28 14:27:14.947640 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 14:27:14.947884 I Settings: loadSettings
+2026-12-28 14:27:14.949101 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 14:27:14.950401 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 14:27:18.661136 I LatinIME: onFinishInputView
+2026-12-28 14:27:18.661593 I LatinIME: onFinishInput
+2026-12-28 14:27:18.662306 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 14:27:18.662537 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 14:27:18.662591 I Settings: loadSettings
+2026-12-28 14:27:18.663152 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 14:27:18.664613 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 14:27:18.725034 I LatinIME: hideWindow
+2026-12-28 14:27:18.726003 I LatinIME: onFinishInputView
+2026-12-28 14:27:18.726218 I LatinIME: onWindowHidden
+2026-12-28 14:30:37.306237 I LatinIME: onFinishInput
+2026-12-28 15:16:40.184207 I LatinIME: onFinishInput
+2026-12-28 15:16:40.309261 I LatinIME: onFinishInput
+2026-12-28 15:16:43.213628 I LatinIME: onFinishInput
+2026-12-28 15:16:43.305182 I LatinIME: onFinishInput
+2026-12-28 15:16:44.469123 I LatinIME: onFinishInput
+2026-12-28 15:17:27.402934 I LatinIME: onFinishInput
+2026-12-28 15:17:28.790839 I LatinIME: onFinishInput
+2026-12-28 15:17:29.074937 I LatinIME: onFinishInput
+2026-12-28 15:21:43.092287 I LatinIME: onFinishInput
+2026-12-28 15:50:31.036636 I LatinIME: onFinishInput
+2026-12-28 16:17:16.459546 I LatinIME: onFinishInput
+2026-12-28 16:17:17.368313 I LatinIME: onFinishInput
+2026-12-28 16:17:17.448986 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 16:17:17.449466 I Settings: loadSettings
+2026-12-28 16:17:17.453579 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 16:17:17.463447 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 16:17:17.540056 I LatinIME: onConfigurationChanged
+2026-12-28 16:17:17.553829 I Settings: loadSettings
+2026-12-28 16:17:17.559909 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 16:17:17.562586 D KeyboardSwitcher: create new input view
+2026-12-28 16:17:17.686963 D LatinIME: onInitializeInterface
+2026-12-28 16:17:17.692144 D KeyboardSwitcher: create new input view
+2026-12-28 16:17:17.742843 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 16:17:17.743048 I Settings: loadSettings
+2026-12-28 16:17:17.743867 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 16:17:17.747823 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 16:17:17.858246 I LatinIME: hideWindow
+2026-12-28 16:17:17.859017 I LatinIME: onWindowHidden
+2026-12-28 16:17:17.859561 I LatinIME: hideWindow
+2026-12-28 16:17:17.859863 I LatinIME: hideWindow
+2026-12-28 16:17:19.635375 I LatinIME: onFinishInputView
+2026-12-28 16:17:19.635614 I LatinIME: onFinishInput
+2026-12-28 18:24:50.472298 I LatinIME: onFinishInput
+2026-12-28 18:33:49.398143 I LatinIME: onFinishInput
+2026-12-28 18:34:01.926673 I LatinIME: onFinishInput
+2026-12-28 18:34:13.018154 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 18:34:13.018195 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 18:34:13.029170 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:34:13.029506 I Settings: loadSettings
+2026-12-28 18:34:13.030120 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:34:13.031463 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 18:34:23.453002 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 18:34:23.490746 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 18:34:23.491229 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:34:23.491457 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 18:34:23.491524 I Settings: loadSettings
+2026-12-28 18:34:23.492002 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:34:23.494132 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 18:34:23.509903 I LatinIME: hideWindow
+2026-12-28 18:34:23.510653 I LatinIME: onFinishInputView
+2026-12-28 18:34:23.511275 I LatinIME: onWindowHidden
+2026-12-28 18:34:43.438673 I LatinIME: onConfigurationChanged
+2026-12-28 18:34:43.440014 I Settings: loadSettings
+2026-12-28 18:34:43.441122 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:34:43.443140 D KeyboardSwitcher: create new input view
+2026-12-28 18:34:43.635023 D LatinIME: onInitializeInterface
+2026-12-28 18:34:53.353860 I LatinIME: onConfigurationChanged
+2026-12-28 18:34:53.365866 I Settings: loadSettings
+2026-12-28 18:34:53.367162 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:34:53.369682 D KeyboardSwitcher: create new input view
+2026-12-28 18:34:53.487331 D LatinIME: onInitializeInterface
+2026-12-28 18:34:54.049265 I LatinIME: onConfigurationChanged
+2026-12-28 18:34:54.076436 I Settings: loadSettings
+2026-12-28 18:34:54.077375 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:34:54.078478 D KeyboardSwitcher: create new input view
+2026-12-28 18:34:54.224954 D LatinIME: onInitializeInterface
+2026-12-28 18:34:58.283935 I LatinIME: onConfigurationChanged
+2026-12-28 18:34:58.290330 I Settings: loadSettings
+2026-12-28 18:34:58.290877 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:34:58.292739 D KeyboardSwitcher: create new input view
+2026-12-28 18:34:58.473140 D LatinIME: onInitializeInterface
+2026-12-28 18:36:51.553254 I LatinIME: onConfigurationChanged
+2026-12-28 18:36:51.555905 I Settings: loadSettings
+2026-12-28 18:36:51.556868 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:36:51.558414 D KeyboardSwitcher: create new input view
+2026-12-28 18:36:51.740871 D LatinIME: onInitializeInterface
+2026-12-28 18:36:51.746762 I LatinIME: onFinishInput
+2026-12-28 18:39:48.760246 I LatinIME: onFinishInput
+2026-12-28 18:42:35.871171 I LatinIME: onConfigurationChanged
+2026-12-28 18:42:35.872895 I Settings: loadSettings
+2026-12-28 18:42:35.874194 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:42:35.875207 D KeyboardSwitcher: create new input view
+2026-12-28 18:42:36.022987 D LatinIME: onInitializeInterface
+2026-12-28 18:42:36.028006 I LatinIME: onFinishInput
+2026-12-28 18:42:37.285940 I LatinIME: onConfigurationChanged
+2026-12-28 18:42:37.288148 I Settings: loadSettings
+2026-12-28 18:42:37.292074 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:42:37.293539 D KeyboardSwitcher: create new input view
+2026-12-28 18:42:37.433529 D LatinIME: onInitializeInterface
+2026-12-28 18:43:05.449139 I LatinIME: onConfigurationChanged
+2026-12-28 18:43:05.462219 I Settings: loadSettings
+2026-12-28 18:43:05.463226 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:43:05.467854 D KeyboardSwitcher: create new input view
+2026-12-28 18:43:05.542044 D LatinIME: onInitializeInterface
+2026-12-28 18:43:05.542451 I LatinIME: onFinishInput
+2026-12-28 18:51:58.777516 I LatinIME: onConfigurationChanged
+2026-12-28 18:51:58.806375 I Settings: loadSettings
+2026-12-28 18:51:58.807533 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:51:58.808655 D KeyboardSwitcher: create new input view
+2026-12-28 18:51:58.953289 D LatinIME: onInitializeInterface
+2026-12-28 18:51:59.039148 I LatinIME: onFinishInput
+2026-12-28 18:51:59.649445 I LatinIME: onConfigurationChanged
+2026-12-28 18:51:59.686917 I Settings: loadSettings
+2026-12-28 18:51:59.692054 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:51:59.695751 D KeyboardSwitcher: create new input view
+2026-12-28 18:51:59.791054 D LatinIME: onInitializeInterface
+2026-12-28 18:52:00.937673 I LatinIME: onFinishInput
+2026-12-28 18:52:03.025295 I LatinIME: onFinishInput
+2026-12-28 18:52:05.804501 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 18:52:05.804564 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 18:52:05.816148 D KeyboardSwitcher: create new input view
+2026-12-28 18:52:05.839198 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:52:05.839440 I Settings: loadSettings
+2026-12-28 18:52:05.839927 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:52:05.841198 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 18:52:30.745744 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 18:52:30.777032 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 18:52:30.777499 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:52:30.777729 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 18:52:30.777786 I Settings: loadSettings
+2026-12-28 18:52:30.779041 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:52:30.780519 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 18:52:30.801593 I LatinIME: hideWindow
+2026-12-28 18:52:30.802301 I LatinIME: onFinishInputView
+2026-12-28 18:52:30.802574 I LatinIME: onWindowHidden
+2026-12-28 18:52:39.524239 I LatinIME: onFinishInput
+2026-12-28 18:52:39.591574 I LatinIME: onConfigurationChanged
+2026-12-28 18:52:39.602938 I Settings: loadSettings
+2026-12-28 18:52:39.605065 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:52:39.611163 D KeyboardSwitcher: create new input view
+2026-12-28 18:52:39.775857 D LatinIME: onInitializeInterface
+2026-12-28 18:53:45.706364 I LatinIME: onFinishInput
+2026-12-28 18:53:46.487429 I LatinIME: onConfigurationChanged
+2026-12-28 18:53:46.495318 I Settings: loadSettings
+2026-12-28 18:53:46.496263 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:53:46.497685 D KeyboardSwitcher: create new input view
+2026-12-28 18:53:46.662153 D LatinIME: onInitializeInterface
+2026-12-28 18:54:07.734882 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 18:54:07.734919 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 18:54:07.740359 D KeyboardSwitcher: create new input view
+2026-12-28 18:54:07.778665 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:54:07.778942 I Settings: loadSettings
+2026-12-28 18:54:07.780042 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:54:07.781387 I LatinIME: Starting input. Cursor position = 28,28
+2026-12-28 18:54:07.802212 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 18:54:07.875478 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 18:54:17.885793 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:54:17.886032 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 18:54:17.886072 I Settings: loadSettings
+2026-12-28 18:54:17.886611 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:54:17.887925 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 18:54:17.915781 I LatinIME: hideWindow
+2026-12-28 18:54:17.916657 I LatinIME: onFinishInputView
+2026-12-28 18:54:17.916889 I LatinIME: onWindowHidden
+2026-12-28 18:54:19.038782 I LatinIME: onConfigurationChanged
+2026-12-28 18:54:19.041954 I Settings: loadSettings
+2026-12-28 18:54:19.043171 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:54:19.049151 D KeyboardSwitcher: create new input view
+2026-12-28 18:54:19.159256 D LatinIME: onInitializeInterface
+2026-12-28 18:54:19.159332 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 18:54:21.749044 I LatinIME: onConfigurationChanged
+2026-12-28 18:54:21.749939 I Settings: loadSettings
+2026-12-28 18:54:21.753182 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:54:21.754192 D KeyboardSwitcher: create new input view
+2026-12-28 18:54:21.917497 D LatinIME: onInitializeInterface
+2026-12-28 18:54:26.495059 I LatinIME: onConfigurationChanged
+2026-12-28 18:54:26.525358 I Settings: loadSettings
+2026-12-28 18:54:26.527007 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:54:26.529258 D KeyboardSwitcher: create new input view
+2026-12-28 18:54:26.664345 D LatinIME: onInitializeInterface
+2026-12-28 18:54:26.666055 I LatinIME: onFinishInput
+2026-12-28 18:55:04.832823 I LatinIME: onFinishInput
+2026-12-28 18:55:06.015017 I LatinIME: onConfigurationChanged
+2026-12-28 18:55:06.015551 I Settings: loadSettings
+2026-12-28 18:55:06.016526 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:55:06.017691 D KeyboardSwitcher: create new input view
+2026-12-28 18:55:06.122899 D LatinIME: onInitializeInterface
+2026-12-28 18:55:50.646327 I LatinIME: onFinishInput
+2026-12-28 18:55:51.716422 I LatinIME: onFinishInput
+2026-12-28 18:55:52.693653 I LatinIME: onFinishInput
+2026-12-28 18:55:53.497313 I LatinIME: onFinishInput
+2026-12-28 18:55:53.502300 D KeyboardSwitcher: create new input view
+2026-12-28 18:55:53.525475 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:55:53.525684 I Settings: loadSettings
+2026-12-28 18:55:53.526152 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:55:53.529911 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 18:55:55.862818 I LatinIME: onFinishInputView
+2026-12-28 18:55:55.863675 I LatinIME: onFinishInput
+2026-12-28 18:55:55.865333 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:55:55.865753 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 18:55:55.865859 I Settings: loadSettings
+2026-12-28 18:55:55.867551 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 18:55:55.869690 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 18:55:55.893621 I LatinIME: hideWindow
+2026-12-28 18:55:55.894188 I LatinIME: onFinishInputView
+2026-12-28 18:55:55.894423 I LatinIME: onWindowHidden
+2026-12-28 18:56:01.089959 I LatinIME: onFinishInput
+2026-12-28 18:56:03.746638 I LatinIME: onFinishInput
+2026-12-28 18:56:05.122777 I LatinIME: onFinishInput
+2026-12-28 18:56:06.091336 I LatinIME: onFinishInput
+2026-12-28 18:56:10.879744 I LatinIME: onFinishInput
+2026-12-28 18:56:12.582158 I LatinIME: onFinishInput
+2026-12-28 18:56:13.566332 I LatinIME: onFinishInput
+2026-12-28 18:56:14.572971 I LatinIME: onFinishInput
+2026-12-28 18:56:17.305873 I LatinIME: onFinishInput
+2026-12-28 18:56:20.781909 I LatinIME: onFinishInput
+2026-12-28 18:56:28.249244 I LatinIME: onFinishInput
+2026-12-28 18:56:30.590958 I LatinIME: onFinishInput
+2026-12-28 18:56:33.100138 I LatinIME: onFinishInput
+2026-12-28 18:56:41.422959 I LatinIME: onFinishInput
+2026-12-28 18:56:42.302652 I LatinIME: onFinishInput
+2026-12-28 18:56:44.602075 I LatinIME: onFinishInput
+2026-12-28 18:56:47.186124 I LatinIME: onFinishInput
+2026-12-28 18:56:49.629799 I LatinIME: onFinishInput
+2026-12-28 18:56:52.713063 I LatinIME: onFinishInput
+2026-12-28 18:56:55.228816 I LatinIME: onFinishInput
+2026-12-28 18:57:00.077917 I LatinIME: onFinishInput
+2026-12-28 18:59:51.688105 I LatinIME: onFinishInput
+2026-12-28 18:59:53.820311 I LatinIME: onFinishInput
+2026-12-28 18:59:55.913315 I LatinIME: onFinishInput
+2026-12-28 18:59:57.293976 I LatinIME: onFinishInput
+2026-12-28 19:00:05.589764 I LatinIME: onFinishInput
+2026-12-28 19:00:06.867623 I LatinIME: onFinishInput
+2026-12-28 19:00:09.106735 I LatinIME: onFinishInput
+2026-12-28 19:00:10.125631 I LatinIME: onFinishInput
+2026-12-28 19:00:30.310662 I LatinIME: onFinishInput
+2026-12-28 19:00:31.728966 I LatinIME: onFinishInput
+2026-12-28 19:00:33.085072 I LatinIME: onFinishInput
+2026-12-28 19:00:33.957408 I LatinIME: onFinishInput
+2026-12-28 19:00:35.031991 I LatinIME: onFinishInput
+2026-12-28 19:00:35.902466 I LatinIME: onFinishInput
+2026-12-28 19:00:38.051259 I LatinIME: onFinishInput
+2026-12-28 19:00:39.184508 I LatinIME: onFinishInput
+2026-12-28 19:01:12.425811 I LatinIME: onFinishInput
+2026-12-28 19:01:14.629138 I LatinIME: onFinishInput
+2026-12-28 19:01:15.012388 I LatinIME: onFinishInput
+2026-12-28 19:01:16.271236 I LatinIME: onFinishInput
+2026-12-28 19:01:16.279679 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:01:16.279871 I Settings: loadSettings
+2026-12-28 19:01:16.280444 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:01:16.281827 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:01:16.324171 I LatinIME: hideWindow
+2026-12-28 19:01:16.324810 I LatinIME: onFinishInputView
+2026-12-28 19:01:16.325055 I LatinIME: onWindowHidden
+2026-12-28 19:01:16.907910 I LatinIME: onFinishInput
+2026-12-28 19:07:01.863439 I LatinIME: onFinishInput
+2026-12-28 19:07:02.871708 I LatinIME: onFinishInput
+2026-12-28 19:07:05.082461 I LatinIME: onFinishInput
+2026-12-28 19:07:17.091707 I LatinIME: onFinishInput
+2026-12-28 19:07:19.666593 I LatinIME: onFinishInput
+2026-12-28 19:07:19.689704 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 19:07:19.694455 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:07:19.694754 I Settings: loadSettings
+2026-12-28 19:07:19.695367 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:07:19.696517 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:07:19.803037 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 19:07:19.908063 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 19:07:38.553089 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 19:07:38.572955 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 19:07:38.573386 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:07:38.573615 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 19:07:38.573661 I Settings: loadSettings
+2026-12-28 19:07:38.574978 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:07:38.576663 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 19:07:38.591783 I LatinIME: hideWindow
+2026-12-28 19:07:38.592434 I LatinIME: onFinishInputView
+2026-12-28 19:07:38.592643 I LatinIME: onWindowHidden
+2026-12-28 19:08:07.464383 I LatinIME: onFinishInput
+2026-12-28 19:08:08.351381 I LatinIME: onFinishInput
+2026-12-28 19:08:08.357167 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:08:08.357379 I Settings: loadSettings
+2026-12-28 19:08:08.357907 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:08:08.360911 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:08:13.630135 I LatinIME: onFinishInputView
+2026-12-28 19:08:13.630633 I LatinIME: onFinishInput
+2026-12-28 19:08:13.631423 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:08:13.631639 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 19:08:13.631679 I Settings: loadSettings
+2026-12-28 19:08:13.632214 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:08:13.633522 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 19:08:13.704094 I LatinIME: hideWindow
+2026-12-28 19:08:13.704977 I LatinIME: onFinishInputView
+2026-12-28 19:08:13.705191 I LatinIME: onWindowHidden
+2026-12-28 19:08:21.677619 I LatinIME: onFinishInput
+2026-12-28 19:08:21.775642 I LatinIME: onFinishInput
+2026-12-28 19:09:30.495705 I LatinIME: onFinishInput
+2026-12-28 19:09:30.563033 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:09:30.563316 I Settings: loadSettings
+2026-12-28 19:09:30.563899 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:09:30.566979 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:09:30.682728 I LatinIME: hideWindow
+2026-12-28 19:09:30.683619 I LatinIME: onFinishInputView
+2026-12-28 19:09:30.683856 I LatinIME: onWindowHidden
+2026-12-28 19:09:31.571495 I LatinIME: onFinishInput
+2026-12-28 19:09:31.592685 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:09:31.592910 I Settings: loadSettings
+2026-12-28 19:09:31.593482 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:09:31.594717 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:09:33.899009 I LatinIME: onFinishInputView
+2026-12-28 19:09:33.899528 I LatinIME: onFinishInput
+2026-12-28 19:09:33.900318 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:09:33.900579 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 19:09:33.900638 I Settings: loadSettings
+2026-12-28 19:09:33.901193 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:09:33.907076 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 19:09:34.043737 I LatinIME: hideWindow
+2026-12-28 19:09:34.044434 I LatinIME: onFinishInputView
+2026-12-28 19:09:34.044618 I LatinIME: onWindowHidden
+2026-12-28 19:09:34.787969 I LatinIME: onFinishInput
+2026-12-28 19:09:34.788395 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 19:09:34.788415 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 19:09:34.821549 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:09:34.821788 I Settings: loadSettings
+2026-12-28 19:09:34.822370 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:09:34.823760 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:09:41.237535 W RichInputConnection: cached text out of sync, reloading
+2026-12-28 19:09:55.540380 W RichInputConnection: cached text out of sync, reloading
+2026-12-28 19:09:55.765046 W RichInputConnection: cached text out of sync, reloading
+2026-12-28 19:10:01.769042 W RichInputConnection: cached text out of sync, reloading
+2026-12-28 19:10:12.274188 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:10:12.274468 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 19:10:12.274539 I Settings: loadSettings
+2026-12-28 19:10:12.275836 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:10:12.277198 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 19:10:12.311308 I LatinIME: hideWindow
+2026-12-28 19:10:12.311939 I LatinIME: onFinishInputView
+2026-12-28 19:10:12.312209 I LatinIME: onWindowHidden
+2026-12-28 19:10:42.344823 I LatinIME: onFinishInput
+2026-12-28 19:10:42.354827 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:10:42.355069 I Settings: loadSettings
+2026-12-28 19:10:42.355634 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:10:42.356894 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:10:42.395035 I LatinIME: hideWindow
+2026-12-28 19:10:42.395835 I LatinIME: onFinishInputView
+2026-12-28 19:10:42.396067 I LatinIME: onWindowHidden
+2026-12-28 19:10:43.077236 I LatinIME: onFinishInput
+2026-12-28 19:10:43.082467 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:10:43.082674 I Settings: loadSettings
+2026-12-28 19:10:43.083120 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:10:43.084190 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:10:45.430998 I LatinIME: onFinishInputView
+2026-12-28 19:10:45.431788 I LatinIME: onFinishInput
+2026-12-28 19:10:45.433514 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:10:45.434105 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 19:10:45.434185 I Settings: loadSettings
+2026-12-28 19:10:45.434950 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:10:45.436120 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 19:10:45.519276 I LatinIME: hideWindow
+2026-12-28 19:10:45.520143 I LatinIME: onFinishInputView
+2026-12-28 19:10:45.520374 I LatinIME: onWindowHidden
+2026-12-28 19:10:49.751933 I LatinIME: onFinishInput
+2026-12-28 19:10:56.000860 I LatinIME: onFinishInput
+2026-12-28 19:10:58.096171 I LatinIME: onFinishInput
+2026-12-28 19:11:00.711577 I LatinIME: onFinishInput
+2026-12-28 19:11:03.037101 I LatinIME: onFinishInput
+2026-12-28 19:11:04.970244 I LatinIME: onFinishInput
+2026-12-28 19:11:14.290527 I LatinIME: onFinishInput
+2026-12-28 19:11:15.677199 I LatinIME: onFinishInput
+2026-12-28 19:11:19.689946 I LatinIME: onFinishInput
+2026-12-28 19:11:20.188104 I LatinIME: onFinishInput
+2026-12-28 19:11:20.188393 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 19:11:20.188456 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 19:11:20.202781 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:11:20.203042 W InputAttributes: Unexpected input class: inputType=0x00001000 imeOptions=0x02000006
+2026-12-28 19:11:20.203080 I Settings: loadSettings
+2026-12-28 19:11:20.204180 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:11:20.205293 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:11:21.243398 I LatinIME: onFinishInputView
+2026-12-28 19:11:21.243728 I LatinIME: onFinishInput
+2026-12-28 19:11:21.244506 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:11:21.244674 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 19:11:21.244727 I Settings: loadSettings
+2026-12-28 19:11:21.245253 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:11:21.246572 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 19:11:21.277077 I LatinIME: hideWindow
+2026-12-28 19:11:21.277730 I LatinIME: onFinishInputView
+2026-12-28 19:11:21.277928 I LatinIME: onWindowHidden
+2026-12-28 19:11:22.078798 I LatinIME: onFinishInput
+2026-12-28 19:11:40.683240 I LatinIME: onFinishInput
+2026-12-28 19:11:42.047855 I LatinIME: onFinishInput
+2026-12-28 19:11:44.866776 I LatinIME: onFinishInput
+2026-12-28 19:11:45.718679 I LatinIME: onFinishInput
+2026-12-28 19:12:06.402597 I LatinIME: onFinishInput
+2026-12-28 19:12:07.115246 I LatinIME: onFinishInput
+2026-12-28 19:12:07.996571 I LatinIME: onFinishInput
+2026-12-28 19:12:09.310424 I LatinIME: onFinishInput
+2026-12-28 19:12:13.131599 I LatinIME: onFinishInput
+2026-12-28 19:12:13.131827 D LatinIME: onInlineSuggestionsResponse called
+2026-12-28 19:12:13.131845 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-28 19:12:13.414220 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:12:13.414538 I Settings: loadSettings
+2026-12-28 19:12:13.415222 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:12:13.416989 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:12:18.670731 I LatinIME: hideWindow
+2026-12-28 19:12:18.671571 I LatinIME: onFinishInputView
+2026-12-28 19:12:18.671768 I LatinIME: onWindowHidden
+2026-12-28 19:12:38.197649 I LatinIME: onFinishInput
+2026-12-28 19:12:38.419669 I LatinIME: onFinishInput
+2026-12-28 19:12:39.503261 I LatinIME: onFinishInput
+2026-12-28 19:12:42.556079 I LatinIME: onFinishInput
+2026-12-28 19:12:43.437641 I LatinIME: onFinishInput
+2026-12-28 19:12:44.663588 I LatinIME: onFinishInput
+2026-12-28 19:12:44.676517 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:12:44.676764 I Settings: loadSettings
+2026-12-28 19:12:44.677319 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:12:44.678525 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:12:44.680787 E RichInputConnection: Unable to connect to the editor to retrieve text.
+2026-12-28 19:12:44.680846 D RichInputConnection: Will try to retrieve text later.
+2026-12-28 19:12:44.686072 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:12:44.686368 I LatinIME: Restarting input. Cursor position = 0,0
+2026-12-28 19:12:49.436265 I LatinIME: onFinishInputView
+2026-12-28 19:12:49.437152 I LatinIME: onFinishInput
+2026-12-28 19:12:49.438678 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:12:49.438880 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 19:12:49.438941 I Settings: loadSettings
+2026-12-28 19:12:49.439438 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:12:49.440642 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 19:12:49.455734 I LatinIME: hideWindow
+2026-12-28 19:12:49.456272 I LatinIME: onFinishInputView
+2026-12-28 19:12:49.456497 I LatinIME: onWindowHidden
+2026-12-28 19:12:51.096603 I LatinIME: onFinishInput
+2026-12-28 19:13:04.624463 I LatinIME: onFinishInput
+2026-12-28 19:13:05.529486 I LatinIME: onFinishInput
+2026-12-28 19:13:08.945359 I LatinIME: onFinishInput
+2026-12-28 19:13:11.865555 I LatinIME: onFinishInput
+2026-12-28 19:13:13.186462 I LatinIME: onFinishInput
+2026-12-28 19:13:13.192876 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:13:13.193121 I Settings: loadSettings
+2026-12-28 19:13:13.193686 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:13:13.195001 I LatinIME: Starting input. Cursor position = 11,11
+2026-12-28 19:13:14.452225 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:13:14.452458 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 19:13:14.452527 I Settings: loadSettings
+2026-12-28 19:13:14.453015 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:13:14.454298 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-28 19:13:14.486494 I LatinIME: hideWindow
+2026-12-28 19:13:14.487086 I LatinIME: onFinishInputView
+2026-12-28 19:13:14.487303 I LatinIME: onWindowHidden
+2026-12-28 19:13:16.492953 I LatinIME: onFinishInput
+2026-12-28 19:13:17.334216 I LatinIME: onFinishInput
+2026-12-28 19:14:11.348302 I LatinIME: onFinishInput
+2026-12-28 19:14:13.332960 I LatinIME: onFinishInput
+2026-12-28 19:14:14.950796 I LatinIME: onFinishInput
+2026-12-28 19:14:26.589541 I LatinIME: onFinishInput
+2026-12-28 19:14:29.962852 I LatinIME: onFinishInput
+2026-12-28 19:14:34.472203 I LatinIME: onFinishInput
+2026-12-28 19:14:35.672389 I LatinIME: onFinishInput
+2026-12-28 19:14:36.782047 I LatinIME: onFinishInput
+2026-12-28 19:14:38.131558 I LatinIME: onFinishInput
+2026-12-28 19:14:58.275449 I LatinIME: onFinishInput
+2026-12-28 19:15:00.183252 I LatinIME: onFinishInput
+2026-12-28 19:15:01.313990 I LatinIME: onFinishInput
+2026-12-28 19:46:46.868813 I LatinIME: onFinishInput
+2026-12-28 19:47:03.304363 I LatinIME: onFinishInput
+2026-12-28 19:47:04.526943 I LatinIME: onFinishInput
+2026-12-28 19:47:33.250762 I LatinIME: onFinishInput
+2026-12-28 19:47:34.353824 I LatinIME: onFinishInput
+2026-12-28 19:47:34.359301 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:47:34.359512 I Settings: loadSettings
+2026-12-28 19:47:34.361586 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:47:34.363357 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:47:34.378840 I LatinIME: hideWindow
+2026-12-28 19:47:34.379334 I LatinIME: onFinishInputView
+2026-12-28 19:47:34.379651 I LatinIME: onWindowHidden
+2026-12-28 19:47:35.367751 I LatinIME: onFinishInput
+2026-12-28 19:47:35.404174 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:47:35.404374 I Settings: loadSettings
+2026-12-28 19:47:35.404924 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:47:35.406160 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 19:47:39.964624 I LatinIME: onFinishInputView
+2026-12-28 19:47:39.965107 I LatinIME: onFinishInput
+2026-12-28 19:47:39.965797 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:47:39.966014 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-28 19:47:39.966058 I Settings: loadSettings
+2026-12-28 19:47:39.966563 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 19:47:39.968719 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-28 19:47:40.010529 I LatinIME: hideWindow
+2026-12-28 19:47:40.011397 I LatinIME: onFinishInputView
+2026-12-28 19:47:40.011597 I LatinIME: onWindowHidden
+2026-12-28 19:47:46.385393 I LatinIME: onFinishInput
+2026-12-28 19:47:46.415196 I LatinIME: onFinishInput
+2026-12-28 20:34:44.698317 I LatinIME: onFinishInput
+2026-12-28 20:34:45.571254 I LatinIME: onFinishInput
+2026-12-28 20:34:45.589460 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 20:34:45.589912 I Settings: loadSettings
+2026-12-28 20:34:45.590916 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-28 20:34:45.594412 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-28 20:34:45.673756 I LatinIME: hideWindow
+2026-12-28 20:34:45.674606 I LatinIME: onFinishInputView
+2026-12-28 20:34:45.674818 I LatinIME: onWindowHidden
+2026-12-28 20:34:46.020796 I LatinIME: onFinishInput
+2026-12-28 20:59:27.931255 I LatinIME: onFinishInput
+2026-12-29 07:18:18.867874 I LatinIME: onFinishInput
+2026-12-29 07:18:21.446709 I LatinIME: onFinishInput
+2026-12-29 07:18:21.446979 D LatinIME: onInlineSuggestionsResponse called
+2026-12-29 07:18:21.446999 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-29 07:18:21.457406 I Settings: loadSettings
+2026-12-29 07:18:21.458031 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:18:21.464453 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:18:21.464663 I Settings: loadSettings
+2026-12-29 07:18:21.465207 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:18:21.467785 I LatinIME: Starting input. Cursor position = 0,6
+2026-12-29 07:18:24.024006 I LatinIME: onFinishInputView
+2026-12-29 07:18:24.024413 I LatinIME: onFinishInput
+2026-12-29 07:18:24.025106 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:18:24.025304 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-29 07:18:24.025403 I Settings: loadSettings
+2026-12-29 07:18:24.025921 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:18:24.027233 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-29 07:18:24.059098 I LatinIME: hideWindow
+2026-12-29 07:18:24.059610 I LatinIME: onFinishInputView
+2026-12-29 07:18:24.059784 I LatinIME: onWindowHidden
+2026-12-29 07:18:24.807397 I LatinIME: onFinishInput
+2026-12-29 07:18:24.812777 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:18:24.813074 I Settings: loadSettings
+2026-12-29 07:18:24.813760 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:18:24.815280 I LatinIME: Starting input. Cursor position = 3,3
+2026-12-29 07:19:03.245873 I LatinIME: onFinishInputView
+2026-12-29 07:19:03.246279 I LatinIME: onFinishInput
+2026-12-29 07:19:03.247216 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:19:03.247558 I Settings: loadSettings
+2026-12-29 07:19:03.249099 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:19:03.250436 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-29 07:19:03.358484 I LatinIME: hideWindow
+2026-12-29 07:19:03.359463 I LatinIME: onFinishInputView
+2026-12-29 07:19:03.359770 I LatinIME: onWindowHidden
+2026-12-29 07:19:09.265439 I LatinIME: onFinishInput
+2026-12-29 07:19:11.043835 I LatinIME: onFinishInput
+2026-12-29 07:19:11.074382 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:19:11.074596 I Settings: loadSettings
+2026-12-29 07:19:11.075156 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:19:11.076465 I LatinIME: Starting input. Cursor position = 68,68
+2026-12-29 07:19:11.166927 I LatinIME: hideWindow
+2026-12-29 07:19:11.167893 I LatinIME: onFinishInputView
+2026-12-29 07:19:11.168097 I LatinIME: onWindowHidden
+2026-12-29 07:19:11.198959 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:19:11.199239 I Settings: loadSettings
+2026-12-29 07:19:11.199854 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:19:11.201423 I LatinIME: Starting input. Cursor position = 68,68
+2026-12-29 07:19:30.697684 I LatinIME: hideWindow
+2026-12-29 07:19:30.698066 I LatinIME: onFinishInputView
+2026-12-29 07:19:30.698316 I LatinIME: onWindowHidden
+2026-12-29 07:19:51.577324 I LatinIME: onFinishInput
+2026-12-29 07:21:15.017487 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:21:15.017738 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-29 07:21:15.017809 I Settings: loadSettings
+2026-12-29 07:21:15.019200 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:21:15.020711 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-29 07:21:15.079896 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:21:15.080105 I Settings: loadSettings
+2026-12-29 07:21:15.080560 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:21:15.081760 I LatinIME: Restarting input. Cursor position = 0,0
+2026-12-29 07:21:16.051231 I LatinIME: hideWindow
+2026-12-29 07:21:16.051995 I LatinIME: onFinishInputView
+2026-12-29 07:21:16.052193 I LatinIME: onWindowHidden
+2026-12-29 07:21:17.802345 I LatinIME: onFinishInput
+2026-12-29 07:21:17.803840 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-29 07:21:17.804647 D LatinIME: onInlineSuggestionsResponse called
+2026-12-29 07:21:17.814050 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:21:17.814313 I Settings: loadSettings
+2026-12-29 07:21:17.814868 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:21:17.816163 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-29 07:21:23.518322 I LatinIME: hideWindow
+2026-12-29 07:21:23.518678 I LatinIME: onFinishInputView
+2026-12-29 07:21:23.518920 I LatinIME: onWindowHidden
+2026-12-29 07:21:26.380900 I LatinIME: onFinishInput
+2026-12-29 07:21:26.655201 I LatinIME: onFinishInput
+2026-12-29 07:21:29.802727 I LatinIME: onFinishInput
+2026-12-29 07:21:32.201396 I LatinIME: onFinishInput
+2026-12-29 07:21:33.456418 I LatinIME: onFinishInput
+2026-12-29 07:21:56.990985 I LatinIME: onFinishInput
+2026-12-29 07:21:56.991248 D LatinIME: onInlineSuggestionsResponse called
+2026-12-29 07:21:56.991269 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-29 07:21:57.000430 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:21:57.000657 I Settings: loadSettings
+2026-12-29 07:21:57.001228 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:21:57.002499 I LatinIME: Starting input. Cursor position = 0,50
+2026-12-29 07:21:57.063755 E RichInputConnection: Unable to connect to the editor to retrieve text.
+2026-12-29 07:21:57.063814 D RichInputConnection: Will try to retrieve text later.
+2026-12-29 07:21:57.087140 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:21:57.087310 I LatinIME: Restarting input. Cursor position = 0,50
+2026-12-29 07:21:59.076947 I LatinIME: hideWindow
+2026-12-29 07:21:59.077778 I LatinIME: onFinishInputView
+2026-12-29 07:21:59.077967 I LatinIME: onWindowHidden
+2026-12-29 07:22:01.959306 I LatinIME: onFinishInput
+2026-12-29 07:22:02.179736 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:22:02.179979 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-29 07:22:02.180040 I Settings: loadSettings
+2026-12-29 07:22:02.180592 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:22:02.181729 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-29 07:22:02.213227 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:22:02.213476 I Settings: loadSettings
+2026-12-29 07:22:02.213956 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:22:02.215253 I LatinIME: Restarting input. Cursor position = 0,0
+2026-12-29 07:22:34.035783 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:22:34.036002 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-29 07:22:34.036077 I Settings: loadSettings
+2026-12-29 07:22:34.037557 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:22:34.038920 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-29 07:22:34.183103 I LatinIME: hideWindow
+2026-12-29 07:22:34.184099 I LatinIME: onFinishInputView
+2026-12-29 07:22:34.184335 I LatinIME: onWindowHidden
+2026-12-29 07:24:05.767339 I LatinIME: onFinishInput
+2026-12-29 07:24:07.426116 I LatinIME: onFinishInput
+2026-12-29 07:24:17.715628 I LatinIME: onFinishInput
+2026-12-29 07:24:29.087388 I LatinIME: onFinishInput
+2026-12-29 07:24:29.785237 I LatinIME: onFinishInput
+2026-12-29 07:24:30.146653 I LatinIME: onFinishInput
+2026-12-29 07:24:30.168778 I LatinIME: onFinishInput
+2026-12-29 07:24:33.421151 I LatinIME: onFinishInput
+2026-12-29 07:24:38.532565 I LatinIME: onFinishInput
+2026-12-29 07:24:39.870352 I LatinIME: onFinishInput
+2026-12-29 07:24:44.599145 I LatinIME: onFinishInput
+2026-12-29 07:24:46.969580 I LatinIME: onFinishInput
+2026-12-29 07:24:49.495439 I LatinIME: onFinishInput
+2026-12-29 07:24:52.065139 I LatinIME: onFinishInput
+2026-12-29 07:24:53.524514 I LatinIME: onFinishInput
+2026-12-29 07:25:02.967405 I LatinIME: onFinishInput
+2026-12-29 07:25:03.436235 I LatinIME: onFinishInput
+2026-12-29 07:25:03.477858 I LatinIME: onFinishInput
+2026-12-29 07:25:03.811975 I LatinIME: onFinishInput
+2026-12-29 07:25:10.436253 I LatinIME: onFinishInput
+2026-12-29 07:25:11.757240 I LatinIME: onFinishInput
+2026-12-29 07:25:11.763670 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:25:11.763939 I Settings: loadSettings
+2026-12-29 07:25:11.764598 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:25:11.765874 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-29 07:25:17.168395 I LatinIME: onFinishInputView
+2026-12-29 07:25:17.168850 I LatinIME: onFinishInput
+2026-12-29 07:25:17.169539 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:25:17.169714 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-29 07:25:17.169760 I Settings: loadSettings
+2026-12-29 07:25:17.170358 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 07:25:17.171769 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-29 07:25:17.245543 I LatinIME: hideWindow
+2026-12-29 07:25:17.246416 I LatinIME: onFinishInputView
+2026-12-29 07:25:17.246633 I LatinIME: onWindowHidden
+2026-12-29 07:25:17.247198 I LatinIME: hideWindow
+2026-12-29 07:25:24.720047 I LatinIME: onFinishInput
+2026-12-29 07:25:24.800424 I LatinIME: onFinishInput
+2026-12-29 09:45:09.811792 I LatinIME: onFinishInput
+2026-12-29 09:45:12.678810 I LatinIME: onFinishInput
+2026-12-29 09:45:12.701933 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 09:45:12.702262 I Settings: loadSettings
+2026-12-29 09:45:12.704972 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 09:45:12.711152 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-29 09:45:12.785216 I LatinIME: hideWindow
+2026-12-29 09:45:12.786109 I LatinIME: onFinishInputView
+2026-12-29 09:45:12.786335 I LatinIME: onWindowHidden
+2026-12-29 09:45:15.526378 I LatinIME: onFinishInput
+2026-12-29 09:46:43.725877 I LatinIME: onFinishInput
+2026-12-29 09:46:45.708028 I LatinIME: onFinishInput
+2026-12-29 09:46:48.603838 I LatinIME: onFinishInput
+2026-12-29 09:46:48.632079 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 09:46:48.632419 I Settings: loadSettings
+2026-12-29 09:46:48.633175 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 09:46:48.634587 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-29 09:46:48.698171 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-29 09:46:48.798505 D LatinIME: onInlineSuggestionsResponse called
+2026-12-29 09:46:58.456291 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 09:46:58.456498 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-29 09:46:58.456548 I Settings: loadSettings
+2026-12-29 09:46:58.457108 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 09:46:58.458277 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-29 09:46:58.471123 I LatinIME: hideWindow
+2026-12-29 09:46:58.471869 I LatinIME: onFinishInputView
+2026-12-29 09:46:58.472091 I LatinIME: onWindowHidden
+2026-12-29 09:47:19.183096 I LatinIME: onFinishInput
+2026-12-29 09:47:19.315709 D LatinIME: onInlineSuggestionsResponse called
+2026-12-29 09:50:12.493686 I LatinIME: onFinishInput
+2026-12-29 09:51:17.828796 I LatinIME: onConfigurationChanged
+2026-12-29 09:51:17.830234 I Settings: loadSettings
+2026-12-29 09:51:17.840903 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 09:51:17.846166 D KeyboardSwitcher: create new input view
+2026-12-29 09:51:18.101872 D LatinIME: onInitializeInterface
+2026-12-29 09:51:19.008612 I LatinIME: onConfigurationChanged
+2026-12-29 09:51:19.014500 I Settings: loadSettings
+2026-12-29 09:51:19.015083 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 09:51:19.017027 D KeyboardSwitcher: create new input view
+2026-12-29 09:51:19.186015 D LatinIME: onInitializeInterface
+2026-12-29 09:52:34.830051 I LatinIME: onFinishInput
+2026-12-29 09:52:39.855243 I LatinIME: onFinishInput
+2026-12-29 09:52:41.292257 I LatinIME: onFinishInput
+2026-12-29 09:59:57.390564 I LatinIME: onFinishInput
+2026-12-29 10:00:00.110796 I LatinIME: onFinishInput
+2026-12-29 10:00:24.221311 I LatinIME: onConfigurationChanged
+2026-12-29 10:00:24.225314 I Settings: loadSettings
+2026-12-29 10:00:24.228312 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 10:00:24.229939 D KeyboardSwitcher: create new input view
+2026-12-29 10:00:24.426478 D LatinIME: onInitializeInterface
+2026-12-29 10:00:27.627062 I LatinIME: onConfigurationChanged
+2026-12-29 10:00:27.631222 I Settings: loadSettings
+2026-12-29 10:00:27.635775 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 10:00:27.637790 D KeyboardSwitcher: create new input view
+2026-12-29 10:00:27.805681 D LatinIME: onInitializeInterface
+2026-12-29 10:00:28.335551 I LatinIME: onConfigurationChanged
+2026-12-29 10:00:28.336092 I Settings: loadSettings
+2026-12-29 10:00:28.336569 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 10:00:28.338323 D KeyboardSwitcher: create new input view
+2026-12-29 10:00:28.526939 D LatinIME: onInitializeInterface
+2026-12-29 10:00:28.724987 I LatinIME: onConfigurationChanged
+2026-12-29 10:00:28.734446 I Settings: loadSettings
+2026-12-29 10:00:28.735424 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 10:00:28.737678 D KeyboardSwitcher: create new input view
+2026-12-29 10:00:28.898267 D LatinIME: onInitializeInterface
+2026-12-29 10:01:43.921130 I LatinIME: onConfigurationChanged
+2026-12-29 10:01:43.925720 I Settings: loadSettings
+2026-12-29 10:01:43.927041 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 10:01:43.928032 D KeyboardSwitcher: create new input view
+2026-12-29 10:01:44.003173 D LatinIME: onInitializeInterface
+2026-12-29 10:01:44.004532 I LatinIME: onFinishInput
+2026-12-29 10:02:19.230648 I LatinIME: onConfigurationChanged
+2026-12-29 10:02:19.231404 I Settings: loadSettings
+2026-12-29 10:02:19.232300 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 10:02:19.233500 D KeyboardSwitcher: create new input view
+2026-12-29 10:02:19.405759 D LatinIME: onInitializeInterface
+2026-12-29 10:02:19.407451 I LatinIME: onFinishInput
+2026-12-29 10:02:21.816428 I LatinIME: onConfigurationChanged
+2026-12-29 10:02:21.836758 I Settings: loadSettings
+2026-12-29 10:02:21.838399 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 10:02:21.839430 D KeyboardSwitcher: create new input view
+2026-12-29 10:02:21.987117 D LatinIME: onInitializeInterface
+2026-12-29 10:02:21.989140 I LatinIME: onFinishInput
+2026-12-29 10:02:27.958496 I LatinIME: onFinishInput
+2026-12-29 10:06:38.418527 I LatinIME: onFinishInput
+2026-12-29 10:06:48.040903 I LatinIME: onFinishInput
+2026-12-29 10:44:06.645250 I LatinIME: onFinishInput
+2026-12-29 10:44:06.735276 I LatinIME: onFinishInput
+2026-12-29 10:44:08.311329 I LatinIME: onFinishInput
+2026-12-29 11:09:12.627368 I LatinIME: onFinishInput
+2026-12-29 11:09:12.727199 I LatinIME: onConfigurationChanged
+2026-12-29 11:09:12.744761 I Settings: loadSettings
+2026-12-29 11:09:12.746149 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:09:12.748491 D KeyboardSwitcher: create new input view
+2026-12-29 11:09:12.822700 D LatinIME: onInitializeInterface
+2026-12-29 11:09:14.677856 I LatinIME: onFinishInput
+2026-12-29 11:09:15.306051 I LatinIME: onFinishInput
+2026-12-29 11:09:15.306290 D LatinIME: onInlineSuggestionsResponse called
+2026-12-29 11:09:15.306311 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-29 11:09:15.316102 D KeyboardSwitcher: create new input view
+2026-12-29 11:09:15.343370 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:09:15.343589 I Settings: loadSettings
+2026-12-29 11:09:15.344090 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:09:15.345557 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-29 11:09:17.962476 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:09:17.962697 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-29 11:09:17.962734 I Settings: loadSettings
+2026-12-29 11:09:17.963189 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:09:17.964288 I LatinIME: Restarting input. Cursor position = -1,-1
+2026-12-29 11:09:18.017884 I LatinIME: hideWindow
+2026-12-29 11:09:18.018573 I LatinIME: onFinishInputView
+2026-12-29 11:09:18.018776 I LatinIME: onWindowHidden
+2026-12-29 11:09:19.103252 I LatinIME: onFinishInput
+2026-12-29 11:09:22.141768 I LatinIME: onFinishInput
+2026-12-29 11:09:22.176892 I LatinIME: onFinishInput
+2026-12-29 11:09:22.562676 I LatinIME: onFinishInput
+2026-12-29 11:09:23.611537 I LatinIME: onFinishInput
+2026-12-29 11:11:24.733468 I LatinIME: onConfigurationChanged
+2026-12-29 11:11:24.734743 I Settings: loadSettings
+2026-12-29 11:11:24.736311 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:11:24.737335 D KeyboardSwitcher: create new input view
+2026-12-29 11:11:24.911835 D LatinIME: onInitializeInterface
+2026-12-29 11:21:22.872684 I LatinIME: onConfigurationChanged
+2026-12-29 11:21:22.924393 I Settings: loadSettings
+2026-12-29 11:21:22.925471 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:21:22.931926 D KeyboardSwitcher: create new input view
+2026-12-29 11:21:23.035118 D LatinIME: onInitializeInterface
+2026-12-29 11:21:23.039445 I LatinIME: onFinishInput
+2026-12-29 11:21:25.429441 I LatinIME: onFinishInput
+2026-12-29 11:21:25.442348 D KeyboardSwitcher: create new input view
+2026-12-29 11:21:25.465994 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:21:25.466239 I Settings: loadSettings
+2026-12-29 11:21:25.466744 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:21:25.469166 I LatinIME: Starting input. Cursor position = 0,0
+2026-12-29 11:21:27.784651 I LatinIME: onFinishInputView
+2026-12-29 11:21:27.785029 I LatinIME: onFinishInput
+2026-12-29 11:21:27.785649 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:21:27.785899 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-29 11:21:27.785972 I Settings: loadSettings
+2026-12-29 11:21:27.786553 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:21:27.787852 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-29 11:21:27.803193 I LatinIME: hideWindow
+2026-12-29 11:21:27.804582 I LatinIME: onFinishInputView
+2026-12-29 11:21:27.804771 I LatinIME: onWindowHidden
+2026-12-29 11:21:43.389502 I LatinIME: onFinishInput
+2026-12-29 11:21:45.112566 I LatinIME: onFinishInput
+2026-12-29 11:21:45.112807 D LatinIME: onInlineSuggestionsResponse called
+2026-12-29 11:21:45.112841 D LatinIME: onCreateInlineSuggestionsRequest called
+2026-12-29 11:21:45.120183 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:21:45.120477 I Settings: loadSettings
+2026-12-29 11:21:45.121764 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:21:45.123745 I LatinIME: Starting input. Cursor position = 0,37
+2026-12-29 11:21:46.563222 I LatinIME: onFinishInputView
+2026-12-29 11:21:46.563570 I LatinIME: onFinishInput
+2026-12-29 11:21:46.564232 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:21:46.564406 I InputAttributes: InputType.TYPE_NULL is specified
+2026-12-29 11:21:46.564445 I Settings: loadSettings
+2026-12-29 11:21:46.564971 W SubtypeSettings: selected subtype SettingsSubtype(locale=, extraValues=) /  not found
+2026-12-29 11:21:46.566265 I LatinIME: Starting input. Cursor position = -1,-1
+2026-12-29 11:21:46.588258 I LatinIME: hideWindow
+2026-12-29 11:21:46.589086 I LatinIME: onFinishInputView
+2026-12-29 11:21:46.589283 I LatinIME: onWindowHidden
