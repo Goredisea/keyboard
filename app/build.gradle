@@ -1,0 +1,183 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+    id "org.jetbrains.kotlin.plugin.parcelize"
+}
+
+android {
+    namespace "helium314.keyboard.latin"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "helium314.keyboard.latin"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        vectorImports {
+            addImport "androidx.vectordrawable.graphics.drawable.PathInterpolatorCompat"
+        }
+
+        externalNativeBuild {
+            ndkBuild {
+                path "src/main/jni/Android.mk"
+            }
+        }
+
+        ndk {
+            abiFilters "armeabi-v7a", "arm64-v8a", "x86", "x86_64"
+        }
+    }
+
+    signingConfigs {
+        debug {
+            keyAlias "androiddebugkey"
+            keyPassword "android"
+            storeFile file("../debug.keystore")
+            storePassword "android"
+        }
+        release {
+            // Configura tu keystore de release aquí
+            keyAlias System.getenv("RELEASE_KEY_ALIAS") ?: "release"
+            keyPassword System.getenv("RELEASE_KEY_PASSWORD") ?: ""
+            storeFile file(System.getenv("RELEASE_KEYSTORE") ?: "../release.keystore")
+            storePassword System.getenv("RELEASE_STORE_PASSWORD") ?: ""
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+            debuggable true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled true
+            debuggable false
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+
+    flavorDimensions "tier"
+    productFlavors {
+        debugNoMinify {
+            dimension "tier"
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+        freeCompilerArgs = ["-Xopt-in=kotlin.RequiresOptIn"]
+    }
+
+    buildFeatures {
+        compose true
+        buildConfig true
+        viewBinding true
+    }
+
+    composeOptions {
+        kotlinCompilerExtensionVersion "1.5.8"
+    }
+
+    packagingOptions {
+        resources {
+            excludes += [
+                "META-INF/AL2.0",
+                "META-INF/LGPL2.1",
+                "META-INF/library/processor_module_info.class",
+            ]
+        }
+        jniLibs {
+            excludes += ["**/libc++_shared.so"]
+        }
+        doNotStrip "**/*.so"
+    }
+
+    sourceSets {
+        main {
+            java {
+                srcDirs("src/main/java")
+                srcDirs("src/main/jni")
+            }
+            jniLibs.srcDirs = ["src/main/jniLibs"]
+            assets.srcDirs = ["src/main/assets"]
+            res.srcDirs = ["src/main/res"]
+            manifest.srcFile("src/main/AndroidManifest.xml")
+        }
+        debug {
+            res.srcDirs = ["src/debug/res"]
+        }
+        debugNoMinify {
+            res.srcDirs = ["src/debugNoMinify/res"]
+        }
+    }
+
+    externalNativeBuild {
+        ndkBuild {
+            path "src/main/jni/Android.mk"
+        }
+    }
+}
+
+dependencies {
+    // AndroidX Core
+    implementation "androidx.core:core-ktx:1.12.0"
+    implementation "androidx.appcompat:appcompat:1.6.1"
+
+    // Jetpack Compose
+    implementation "androidx.activity:activity-compose:1.8.2"
+    implementation "androidx.compose.ui:ui:1.5.8"
+    implementation "androidx.compose.ui:ui-graphics:1.5.8"
+    implementation "androidx.compose.ui:ui-tooling-preview:1.5.8"
+    implementation "androidx.compose.material:material:1.5.8"
+    implementation "androidx.compose.runtime:runtime:1.5.8"
+    implementation "androidx.compose.runtime:runtime-livedata:1.5.8"
+
+    // Compose compiler (separate for older AGP)
+    implementation "androidx.compose.compiler:compiler:1.5.8"
+
+    // Lifecycle
+    implementation "androidx.lifecycle:lifecycle-runtime-ktx:2.8.2"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.2"
+
+    // Color picker (skydoves)
+    implementation "com.github.skydoves:colorpicker:2.2.0"
+    implementation "com.github.skydoves:colorpicker-compose:2.2.0"
+
+    // Reorderable list (sh.calvin)
+    implementation "sh.calvin:reorderable:1.0.0"
+
+    // ConstraintLayout
+    implementation "androidx.constraintlayout:constraintlayout:2.1.4"
+
+    // Preferences
+    implementation "androidx.preference:preference-ktx:1.2.1"
+
+    // Testing
+    testImplementation "junit:junit:4.13.2"
+    testImplementation "org.robolectric:robolectric:4.10.4"
+    androidTestImplementation "androidx.test.ext:junit:1.1.5"
+    androidTestImplementation "androidx.test.espresso:espresso-core:3.5.1"
+    androidTestImplementation "androidx.compose.ui:ui-test-junit4:1.5.8"
+    debugImplementation "androidx.compose.ui:ui-tooling:1.5.8"
+    debugImplementation "androidx.compose.ui:ui-test-manifest:1.5.8"
+
+    // Kotlin stdlib
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.22"
+}
+
+tasks.named("androidDependencies") {
+    dependsOn("externalNativeBuildDebug")
+}
